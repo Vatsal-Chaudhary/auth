@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: pure-client
+  security:
+    oauth2:
+      client:
+        registration:
+          keycloak-client:
+            client-id: oauth2-client-credentials
+            client-secret: aRr5gCOPb8pQY1Vj9MdPiQ8Y3xMmAX68
+            authorization-grant-type: client_credentials
+            scope: openid
+        provider:
+          keycloak-client:
+            token-uri: http://localhost:8181/realms/oauth2-demo/protocol/openid-connect/token
+server:
+  port: 8081
+
+service2:
+  url: http://localhost:8082
